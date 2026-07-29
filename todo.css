@@ -1,7 +1,7 @@
 
     body {
       font-family: Arial, sans-serif;
-      background-image: url('f3.jpeg');
+      background-image: url('https://pixabay.com/images/download/moinzon-mountains-1412683_1920.png');
       background-repeat: no-repeat;
       background-size: cover;
       background-position: center;
@@ -54,28 +54,7 @@
       color: white;
     }
     
-    /*@keyframes glow {
-      0% {
-        border-color: #ff00ff;
-        box-shadow: 0 0 10px #ff00ff, 0 0 20px #ff00ff, 0 0 40px #ff00ff;
-      }
-      25% {
-        border-color: #0d00ff;
-        box-shadow: 0 0 10px #0000ff, 0 0 20px #001aff, 0 0 40px #0004ff;
-      }
-      50% {
-        border-color: #00ff00;
-        box-shadow: 0 0 10px #00ff00, 0 0 20px #00ff00, 0 0 40px #00ff00;
-      }
-      75% {
-        border-color: #ffff00;
-        box-shadow: 0 0 10px #ffff00, 0 0 20px #ffff00, 0 0 40px #ffff00;
-      }
-      100% {
-        border-color: #ff0000;
-        box-shadow: 0 0 10px #ff0000, 0 0 20px #ff0000, 0 0 40px #ff0000;
-      }
-    }*/
+    
     .add:hover {
        background-color: white;
        color: navy;
@@ -99,46 +78,15 @@
       align-items: center;
     }
     .delete {
-      background: linear-gradient(
-        200deg,
-        #fe3838,
-        #f86fd6,
-        #e98834,
-        #ee7d49
-        
-    );
+      background-color: red; 
       color: white;
-      animation: glow 2s infinite alternate;
     }
-    .delete:hover {
-      background: linear-gradient(
-        200deg,
-        #fe5f38,
-        #f36565,
-        #e98834,
-        #ee49ee
-    );
-    }
+    
     .edit {
-      background: linear-gradient(
-        200deg,
-        #abfe38,
-        #6ff8ad,
-        #43e934,
-        #5fee49
-    );
+      background-color: green; 
       color: white;
-      animation: glow 2s infinite alternate;
     }
-    .edit:hover {
-      background: linear-gradient(
-        200deg,
-        #e7fe38,
-        #a9f25c,
-        #e9bf34,
-        #5aee49
-    );
-    }
+    
 
 @media (max-width:600px) {
     body{
