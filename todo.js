@@ -6,8 +6,8 @@ const tasklist = document.getElementById('taskList');
 // Load saved tasks from localStorage
 window.onload = loadtasks;
 
-btn.addEventListener('click', function(){
-    if(userinput.value.trim() == ''){
+btn.addEventListener('click', function () {
+    if (userinput.value.trim() == '') {
         alert("Please Enter a Task.");
         return;
     }
@@ -17,21 +17,21 @@ btn.addEventListener('click', function(){
 });
 
 // Add Task Function
-function addtask(tasktext){
+function addtask(tasktext) {
     let li = document.createElement('li');
     console.log(li);
-    
+
     let span = document.createElement('span');
     span.textContent = tasktext;
 
 
     // Edit button
     let editbtn = document.createElement('button');
-    editbtn.className ='edit';
-    editbtn.textContent = "Edit";
-    editbtn.onclick = function() {
+    editbtn.className = 'edit';
+    editbtn.innerHTML = '<i class="fa-solid fa-pen-to-square"></i>';
+    editbtn.onclick = function () {
         let newtask = prompt("Edit your Task:- ");
-        if(newtask != null && newtask.trim() != ''){
+        if (newtask != null && newtask.trim() != '') {
             span.textContent = newtask.trim();
             savetasks();
         }
@@ -39,9 +39,9 @@ function addtask(tasktext){
 
     // Delete button
     let del = document.createElement('button');
-    del.className ='delete';
+    del.className = 'delete';
     del.textContent = "X";
-    del.onclick = function(){
+    del.onclick = function () {
         li.remove();
         savetasks();
     }
@@ -56,7 +56,7 @@ function addtask(tasktext){
 }
 
 // Save tasks in localStorage
-function savetasks(){
+function savetasks() {
     let tasks = [];
     tasklist.querySelectorAll('li span').forEach(span => {
         tasks.push(span.textContent);
@@ -65,7 +65,7 @@ function savetasks(){
 }
 
 // Load tasks from localStorage
-function loadtasks(){
+function loadtasks() {
     let tasks = JSON.parse(localStorage.getItem('tasks')) || [];
     tasks.forEach(task => addtask(task));
 }
