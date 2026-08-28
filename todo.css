@@ -1,7 +1,7 @@
 
     body {
       font-family: Arial, sans-serif;
-      background-image: url('https://pixabay.com/images/download/moinzon-mountains-1412683_1920.png');
+      background-image: url("https://res.cloudinary.com/dpffe7ryv/image/upload/v1787892479/q6ka1sdiohwtsiqadozd.jpg");
       background-repeat: no-repeat;
       background-size: cover;
       background-position: center;
@@ -14,8 +14,8 @@
       backdrop-filter: blur(5px);
       padding: 20px;
       width: 360px;
-      border-radius: 10px;
-      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      border-radius: 20px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.7);
     }
     h2 {
       text-align: center;
@@ -35,7 +35,7 @@
       border: 2px solid #f1f1f1;
     }
     input:focus{
-        border-color: #6fbff8;
+        border-color: cyan;
     }
     input::placeholder{
         color: #fff;
